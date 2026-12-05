@@ -57,7 +57,7 @@ export default function Navbar() {
         </ul>
         <div className="flex items-center gap-2">
           <div className="hidden sm:block">
-            <Button {...whatsappProps()}>Order Now</Button>
+            <Button {...whatsappProps()}>Contact</Button>
           </div>
           <button
             type="button"
